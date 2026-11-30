@@ -1,10 +1,10 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\1TIK\\!CAMPUS\\PV - [3]\\proyek\\WinFormsApp1\\",
+  "WorkspaceRootPath": "D:\\1TIK\\!CAMPUS\\PV - [3]\\proyek\\lion-parcel\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|d:\\1tik\\!campus\\pv - [3]\\proyek\\winformsapp1\\winformsapp1\\dbcon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|solutionrelative:winformsapp1\\dbcon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|d:\\1tik\\!campus\\pv - [3]\\proyek\\lion-parcel\\winformsapp1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|solutionrelative:winformsapp1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
   "DocumentGroupContainers": [
@@ -19,15 +19,14 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "DBCon.cs",
-              "DocumentMoniker": "D:\\1TIK\\!CAMPUS\\PV - [3]\\proyek\\WinFormsApp1\\WinFormsApp1\\DBCon.cs",
-              "RelativeDocumentMoniker": "WinFormsApp1\\DBCon.cs",
-              "ToolTip": "D:\\1TIK\\!CAMPUS\\PV - [3]\\proyek\\WinFormsApp1\\WinFormsApp1\\DBCon.cs",
-              "RelativeToolTip": "WinFormsApp1\\DBCon.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\1TIK\\!CAMPUS\\PV - [3]\\proyek\\lion-parcel\\WinFormsApp1\\Form1.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\Form1.cs",
+              "ToolTip": "D:\\1TIK\\!CAMPUS\\PV - [3]\\proyek\\lion-parcel\\WinFormsApp1\\Form1.cs [Design]",
+              "RelativeToolTip": "WinFormsApp1\\Form1.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-30T13:48:22.867Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-30T15:30:44.28Z",
+              "EditorCaption": " [Design]"
             }
           ]
         }
