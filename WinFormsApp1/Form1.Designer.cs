@@ -2,15 +2,8 @@
 {
     partial class Form1
     {
-        /// <summary>
-        ///  Required designer variable.
-        /// </summary>
         private System.ComponentModel.IContainer components = null;
 
-        /// <summary>
-        ///  Clean up any resources being used.
-        /// </summary>
-        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
         protected override void Dispose(bool disposing)
         {
             if (disposing && (components != null))
@@ -22,38 +15,39 @@
 
         #region Windows Form Designer generated code
 
-        /// <summary>
-        ///  Required method for Designer support - do not modify
-        ///  the contents of this method with the code editor.
-        /// </summary>
         private void InitializeComponent()
         {
             label1 = new Label();
-            label2 = new Label();
-            label3 = new Label();
+            lblLokasi = new Label();
+            lblNamaKurir = new Label();
             label4 = new Label();
+            btnPaketTersedia = new Button();
+            btnPaketSaya = new Button();
+            btnSerahTerima = new Button();
+            btnHistory = new Button();
+            btnProfil = new Button();
             label5 = new Label();
             panel1 = new Panel();
+            lblPaketTersediaCount = new Label();
+            label13Title = new Label();
             label6 = new Label();
             panel5 = new Panel();
-            label7 = new Label();
-            label8 = new Label();
-            label9 = new Label();
+            lblActivity1Time = new Label();
+            lblActivity1Sub = new Label();
+            lblActivity1 = new Label();
             panel6 = new Panel();
-            label10 = new Label();
-            label11 = new Label();
-            label12 = new Label();
-            label13 = new Label();
-            label14 = new Label();
+            lblActivity2Time = new Label();
+            lblActivity2Sub = new Label();
+            lblActivity2 = new Label();
             panel2 = new Panel();
-            label15 = new Label();
-            label16 = new Label();
+            lblSedangDibawaCount = new Label();
+            label16Title = new Label();
             panel3 = new Panel();
-            label17 = new Label();
-            label18 = new Label();
+            lblSelesaiCount = new Label();
+            label18Title = new Label();
             panel4 = new Panel();
-            label19 = new Label();
-            label20 = new Label();
+            lblDititipkanCount = new Label();
+            label20Title = new Label();
             panel1.SuspendLayout();
             panel5.SuspendLayout();
             panel6.SuspendLayout();
@@ -72,23 +66,23 @@
             label1.TabIndex = 0;
             label1.Text = "Kurir Leaderboard";
             // 
-            // label2
+            // lblLokasi
             // 
-            label2.AutoSize = true;
-            label2.Location = new Point(12, 45);
-            label2.Name = "label2";
-            label2.Size = new Size(206, 25);
-            label2.TabIndex = 1;
-            label2.Text = "Sistem Ekspedisi - (Kota)";
+            lblLokasi.AutoSize = true;
+            lblLokasi.Location = new Point(12, 45);
+            lblLokasi.Name = "lblLokasi";
+            lblLokasi.Size = new Size(206, 25);
+            lblLokasi.TabIndex = 1;
+            lblLokasi.Text = "Sistem Ekspedisi - (Kota)";
             // 
-            // label3
+            // lblNamaKurir
             // 
-            label3.AutoSize = true;
-            label3.Location = new Point(12, 87);
-            label3.Name = "label3";
-            label3.Size = new Size(99, 25);
-            label3.TabIndex = 2;
-            label3.Text = "(username)";
+            lblNamaKurir.AutoSize = true;
+            lblNamaKurir.Location = new Point(12, 87);
+            lblNamaKurir.Name = "lblNamaKurir";
+            lblNamaKurir.Size = new Size(99, 25);
+            lblNamaKurir.TabIndex = 2;
+            lblNamaKurir.Text = "(username)";
             // 
             // label4
             // 
@@ -99,215 +93,270 @@
             label4.TabIndex = 3;
             label4.Text = "Kurir";
             // 
+            // btnPaketTersedia
+            // 
+            btnPaketTersedia.Location = new Point(12, 150);
+            btnPaketTersedia.Name = "btnPaketTersedia";
+            btnPaketTersedia.Size = new Size(140, 34);
+            btnPaketTersedia.TabIndex = 4;
+            btnPaketTersedia.Text = "Paket Tersedia";
+            btnPaketTersedia.UseVisualStyleBackColor = true;
+            btnPaketTersedia.Click += btnPaketTersedia_Click;
+            // 
+            // btnPaketSaya
+            // 
+            btnPaketSaya.Location = new Point(158, 150);
+            btnPaketSaya.Name = "btnPaketSaya";
+            btnPaketSaya.Size = new Size(120, 34);
+            btnPaketSaya.TabIndex = 5;
+            btnPaketSaya.Text = "Paket Saya";
+            btnPaketSaya.UseVisualStyleBackColor = true;
+            btnPaketSaya.Click += btnPaketSaya_Click;
+            // 
+            // btnSerahTerima
+            // 
+            btnSerahTerima.Location = new Point(284, 150);
+            btnSerahTerima.Name = "btnSerahTerima";
+            btnSerahTerima.Size = new Size(130, 34);
+            btnSerahTerima.TabIndex = 6;
+            btnSerahTerima.Text = "Serah Terima";
+            btnSerahTerima.UseVisualStyleBackColor = true;
+            btnSerahTerima.Click += btnSerahTerima_Click;
+            // 
+            // btnHistory
+            // 
+            btnHistory.Location = new Point(420, 150);
+            btnHistory.Name = "btnHistory";
+            btnHistory.Size = new Size(100, 34);
+            btnHistory.TabIndex = 7;
+            btnHistory.Text = "History";
+            btnHistory.UseVisualStyleBackColor = true;
+            btnHistory.Click += btnHistory_Click;
+            // 
+            // btnProfil
+            // 
+            btnProfil.Location = new Point(526, 150);
+            btnProfil.Name = "btnProfil";
+            btnProfil.Size = new Size(100, 34);
+            btnProfil.TabIndex = 8;
+            btnProfil.Text = "Profil Saya";
+            btnProfil.UseVisualStyleBackColor = true;
+            btnProfil.Click += btnProfil_Click;
+            // 
             // label5
             // 
             label5.AutoSize = true;
-            label5.Location = new Point(12, 150);
+            label5.Location = new Point(12, 198);
             label5.Name = "label5";
             label5.Size = new Size(231, 25);
-            label5.TabIndex = 4;
+            label5.TabIndex = 9;
             label5.Text = "Ringkasan pekerjaan hari ini";
             // 
             // panel1
             // 
-            panel1.Controls.Add(label14);
-            panel1.Controls.Add(label13);
-            panel1.Location = new Point(12, 178);
+            panel1.Controls.Add(label13Title);
+            panel1.Controls.Add(lblPaketTersediaCount);
+            panel1.Location = new Point(12, 226);
             panel1.Name = "panel1";
             panel1.Size = new Size(300, 150);
-            panel1.TabIndex = 5;
+            panel1.TabIndex = 10;
+            // 
+            // lblPaketTersediaCount
+            // 
+            lblPaketTersediaCount.AutoSize = true;
+            lblPaketTersediaCount.Font = new Font("Segoe UI", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblPaketTersediaCount.Location = new Point(16, 47);
+            lblPaketTersediaCount.Name = "lblPaketTersediaCount";
+            lblPaketTersediaCount.Size = new Size(41, 48);
+            lblPaketTersediaCount.TabIndex = 0;
+            lblPaketTersediaCount.Text = "0";
+            // 
+            // label13Title
+            // 
+            label13Title.AutoSize = true;
+            label13Title.Location = new Point(18, 95);
+            label13Title.Name = "label13Title";
+            label13Title.Size = new Size(121, 25);
+            label13Title.TabIndex = 1;
+            label13Title.Text = "Paket tersedia";
             // 
             // label6
             // 
             label6.AutoSize = true;
-            label6.Location = new Point(12, 496);
+            label6.Location = new Point(12, 544);
             label6.Name = "label6";
             label6.Size = new Size(139, 25);
-            label6.TabIndex = 8;
+            label6.TabIndex = 11;
             label6.Text = "Recent Activities";
             // 
             // panel5
             // 
-            panel5.Controls.Add(label9);
-            panel5.Controls.Add(label8);
-            panel5.Controls.Add(label7);
-            panel5.Location = new Point(12, 524);
+            panel5.Controls.Add(lblActivity1Time);
+            panel5.Controls.Add(lblActivity1Sub);
+            panel5.Controls.Add(lblActivity1);
+            panel5.Location = new Point(12, 572);
             panel5.Name = "panel5";
-            panel5.Size = new Size(606, 124);
-            panel5.TabIndex = 6;
+            panel5.Size = new Size(606, 100);
+            panel5.TabIndex = 12;
             // 
-            // label7
+            // lblActivity1
             // 
-            label7.AutoSize = true;
-            label7.Location = new Point(18, 31);
-            label7.Name = "label7";
-            label7.Size = new Size(225, 25);
-            label7.TabIndex = 9;
-            label7.Text = "Paket (kode) - Telah diantar";
+            lblActivity1.AutoSize = true;
+            lblActivity1.Location = new Point(18, 20);
+            lblActivity1.Name = "lblActivity1";
+            lblActivity1.Size = new Size(150, 25);
+            lblActivity1.TabIndex = 0;
+            lblActivity1.Text = "Belum ada aktivitas";
             // 
-            // label8
+            // lblActivity1Sub
             // 
-            label8.AutoSize = true;
-            label8.Location = new Point(18, 65);
-            label8.Name = "label8";
-            label8.Size = new Size(232, 25);
-            label8.TabIndex = 10;
-            label8.Text = "Cabang Ngagel - Gudang A";
+            lblActivity1Sub.AutoSize = true;
+            lblActivity1Sub.Location = new Point(18, 54);
+            lblActivity1Sub.Name = "lblActivity1Sub";
+            lblActivity1Sub.Size = new Size(19, 25);
+            lblActivity1Sub.TabIndex = 1;
+            lblActivity1Sub.Text = "-";
             // 
-            // label9
+            // lblActivity1Time
             // 
-            label9.AutoSize = true;
-            label9.Location = new Point(532, 45);
-            label9.Name = "label9";
-            label9.Size = new Size(56, 25);
-            label9.TabIndex = 11;
-            label9.Text = "08:00";
+            lblActivity1Time.AutoSize = true;
+            lblActivity1Time.Location = new Point(532, 36);
+            lblActivity1Time.Name = "lblActivity1Time";
+            lblActivity1Time.Size = new Size(19, 25);
+            lblActivity1Time.TabIndex = 2;
+            lblActivity1Time.Text = "-";
             // 
             // panel6
             // 
-            panel6.Controls.Add(label10);
-            panel6.Controls.Add(label11);
-            panel6.Controls.Add(label12);
-            panel6.Location = new Point(10, 654);
+            panel6.Controls.Add(lblActivity2Time);
+            panel6.Controls.Add(lblActivity2Sub);
+            panel6.Controls.Add(lblActivity2);
+            panel6.Location = new Point(10, 678);
             panel6.Name = "panel6";
-            panel6.Size = new Size(606, 124);
-            panel6.TabIndex = 12;
+            panel6.Size = new Size(606, 100);
+            panel6.TabIndex = 13;
             // 
-            // label10
+            // lblActivity2
             // 
-            label10.AutoSize = true;
-            label10.Location = new Point(532, 45);
-            label10.Name = "label10";
-            label10.Size = new Size(56, 25);
-            label10.TabIndex = 11;
-            label10.Text = "10:00";
+            lblActivity2.AutoSize = true;
+            lblActivity2.Location = new Point(18, 20);
+            lblActivity2.Name = "lblActivity2";
+            lblActivity2.Size = new Size(150, 25);
+            lblActivity2.TabIndex = 0;
+            lblActivity2.Text = "Belum ada aktivitas";
             // 
-            // label11
+            // lblActivity2Sub
             // 
-            label11.AutoSize = true;
-            label11.Location = new Point(18, 65);
-            label11.Name = "label11";
-            label11.Size = new Size(232, 25);
-            label11.TabIndex = 10;
-            label11.Text = "Cabang Ngagel - Gudang A";
+            lblActivity2Sub.AutoSize = true;
+            lblActivity2Sub.Location = new Point(18, 54);
+            lblActivity2Sub.Name = "lblActivity2Sub";
+            lblActivity2Sub.Size = new Size(19, 25);
+            lblActivity2Sub.TabIndex = 1;
+            lblActivity2Sub.Text = "-";
             // 
-            // label12
+            // lblActivity2Time
             // 
-            label12.AutoSize = true;
-            label12.Location = new Point(18, 31);
-            label12.Name = "label12";
-            label12.Size = new Size(224, 25);
-            label12.TabIndex = 9;
-            label12.Text = "Paket (kode) - Siap diambil";
-            // 
-            // label13
-            // 
-            label13.AutoSize = true;
-            label13.Font = new Font("Segoe UI", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label13.Location = new Point(16, 47);
-            label13.Name = "label13";
-            label13.Size = new Size(62, 48);
-            label13.TabIndex = 13;
-            label13.Text = "12";
-            // 
-            // label14
-            // 
-            label14.AutoSize = true;
-            label14.Location = new Point(18, 95);
-            label14.Name = "label14";
-            label14.Size = new Size(121, 25);
-            label14.TabIndex = 13;
-            label14.Text = "Paket tersedia";
+            lblActivity2Time.AutoSize = true;
+            lblActivity2Time.Location = new Point(532, 36);
+            lblActivity2Time.Name = "lblActivity2Time";
+            lblActivity2Time.Size = new Size(19, 25);
+            lblActivity2Time.TabIndex = 2;
+            lblActivity2Time.Text = "-";
             // 
             // panel2
             // 
-            panel2.Controls.Add(label15);
-            panel2.Controls.Add(label16);
-            panel2.Location = new Point(318, 178);
+            panel2.Controls.Add(label16Title);
+            panel2.Controls.Add(lblSedangDibawaCount);
+            panel2.Location = new Point(318, 226);
             panel2.Name = "panel2";
             panel2.Size = new Size(300, 150);
             panel2.TabIndex = 14;
             // 
-            // label15
+            // lblSedangDibawaCount
             // 
-            label15.AutoSize = true;
-            label15.Location = new Point(18, 95);
-            label15.Name = "label15";
-            label15.Size = new Size(134, 25);
-            label15.TabIndex = 13;
-            label15.Text = "Sedang dibawa";
+            lblSedangDibawaCount.AutoSize = true;
+            lblSedangDibawaCount.Font = new Font("Segoe UI", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblSedangDibawaCount.Location = new Point(16, 47);
+            lblSedangDibawaCount.Name = "lblSedangDibawaCount";
+            lblSedangDibawaCount.Size = new Size(41, 48);
+            lblSedangDibawaCount.TabIndex = 0;
+            lblSedangDibawaCount.Text = "0";
             // 
-            // label16
+            // label16Title
             // 
-            label16.AutoSize = true;
-            label16.Font = new Font("Segoe UI", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label16.Location = new Point(16, 47);
-            label16.Name = "label16";
-            label16.Size = new Size(62, 48);
-            label16.TabIndex = 13;
-            label16.Text = "12";
+            label16Title.AutoSize = true;
+            label16Title.Location = new Point(18, 95);
+            label16Title.Name = "label16Title";
+            label16Title.Size = new Size(134, 25);
+            label16Title.TabIndex = 1;
+            label16Title.Text = "Sedang dibawa";
             // 
             // panel3
             // 
-            panel3.Controls.Add(label17);
-            panel3.Controls.Add(label18);
-            panel3.Location = new Point(318, 334);
+            panel3.Controls.Add(label18Title);
+            panel3.Controls.Add(lblSelesaiCount);
+            panel3.Location = new Point(318, 382);
             panel3.Name = "panel3";
             panel3.Size = new Size(300, 150);
             panel3.TabIndex = 15;
             // 
-            // label17
+            // lblSelesaiCount
             // 
-            label17.AutoSize = true;
-            label17.Location = new Point(18, 95);
-            label17.Name = "label17";
-            label17.Size = new Size(117, 25);
-            label17.TabIndex = 13;
-            label17.Text = "Tugas Selesai";
+            lblSelesaiCount.AutoSize = true;
+            lblSelesaiCount.Font = new Font("Segoe UI", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblSelesaiCount.Location = new Point(16, 47);
+            lblSelesaiCount.Name = "lblSelesaiCount";
+            lblSelesaiCount.Size = new Size(41, 48);
+            lblSelesaiCount.TabIndex = 0;
+            lblSelesaiCount.Text = "0";
             // 
-            // label18
+            // label18Title
             // 
-            label18.AutoSize = true;
-            label18.Font = new Font("Segoe UI", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label18.Location = new Point(16, 47);
-            label18.Name = "label18";
-            label18.Size = new Size(62, 48);
-            label18.TabIndex = 13;
-            label18.Text = "12";
+            label18Title.AutoSize = true;
+            label18Title.Location = new Point(18, 95);
+            label18Title.Name = "label18Title";
+            label18Title.Size = new Size(117, 25);
+            label18Title.TabIndex = 1;
+            label18Title.Text = "Tugas Selesai";
             // 
             // panel4
             // 
-            panel4.Controls.Add(label19);
-            panel4.Controls.Add(label20);
-            panel4.Location = new Point(12, 334);
+            panel4.Controls.Add(label20Title);
+            panel4.Controls.Add(lblDititipkanCount);
+            panel4.Location = new Point(12, 382);
             panel4.Name = "panel4";
             panel4.Size = new Size(300, 150);
-            panel4.TabIndex = 15;
+            panel4.TabIndex = 16;
             // 
-            // label19
+            // lblDititipkanCount
             // 
-            label19.AutoSize = true;
-            label19.Location = new Point(18, 95);
-            label19.Name = "label19";
-            label19.Size = new Size(141, 25);
-            label19.TabIndex = 13;
-            label19.Text = "Sudah dititipkan";
+            lblDititipkanCount.AutoSize = true;
+            lblDititipkanCount.Font = new Font("Segoe UI", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblDititipkanCount.Location = new Point(16, 47);
+            lblDititipkanCount.Name = "lblDititipkanCount";
+            lblDititipkanCount.Size = new Size(41, 48);
+            lblDititipkanCount.TabIndex = 0;
+            lblDititipkanCount.Text = "0";
             // 
-            // label20
+            // label20Title
             // 
-            label20.AutoSize = true;
-            label20.Font = new Font("Segoe UI", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label20.Location = new Point(16, 47);
-            label20.Name = "label20";
-            label20.Size = new Size(62, 48);
-            label20.TabIndex = 13;
-            label20.Text = "12";
+            label20Title.AutoSize = true;
+            label20Title.Location = new Point(18, 95);
+            label20Title.Name = "label20Title";
+            label20Title.Size = new Size(141, 25);
+            label20Title.TabIndex = 1;
+            label20Title.Text = "Sudah dititipkan";
             // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(10F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(628, 789);
+            ClientSize = new Size(640, 800);
+            Controls.Add(btnProfil);
+            Controls.Add(btnHistory);
+            Controls.Add(btnSerahTerima);
+            Controls.Add(btnPaketSaya);
+            Controls.Add(btnPaketTersedia);
             Controls.Add(panel4);
             Controls.Add(panel3);
             Controls.Add(panel2);
@@ -317,11 +366,12 @@
             Controls.Add(panel1);
             Controls.Add(label5);
             Controls.Add(label4);
-            Controls.Add(label3);
-            Controls.Add(label2);
+            Controls.Add(lblNamaKurir);
+            Controls.Add(lblLokasi);
             Controls.Add(label1);
             Name = "Form1";
-            Text = "Form1";
+            StartPosition = FormStartPosition.CenterScreen;
+            Text = "Dashboard Kurir";
             panel1.ResumeLayout(false);
             panel1.PerformLayout();
             panel5.ResumeLayout(false);
@@ -341,30 +391,35 @@
         #endregion
 
         private Label label1;
-        private Label label2;
-        private Label label3;
+        private Label lblLokasi;
+        private Label lblNamaKurir;
         private Label label4;
+        private Button btnPaketTersedia;
+        private Button btnPaketSaya;
+        private Button btnSerahTerima;
+        private Button btnHistory;
+        private Button btnProfil;
         private Label label5;
         private Panel panel1;
+        private Label lblPaketTersediaCount;
+        private Label label13Title;
         private Label label6;
-        private Label label13;
         private Panel panel5;
-        private Label label9;
-        private Label label8;
-        private Label label7;
+        private Label lblActivity1Time;
+        private Label lblActivity1Sub;
+        private Label lblActivity1;
         private Panel panel6;
-        private Label label10;
-        private Label label11;
-        private Label label12;
-        private Label label14;
+        private Label lblActivity2Time;
+        private Label lblActivity2Sub;
+        private Label lblActivity2;
         private Panel panel2;
-        private Label label15;
-        private Label label16;
+        private Label lblSedangDibawaCount;
+        private Label label16Title;
         private Panel panel3;
-        private Label label17;
-        private Label label18;
+        private Label lblSelesaiCount;
+        private Label label18Title;
         private Panel panel4;
-        private Label label19;
-        private Label label20;
+        private Label lblDititipkanCount;
+        private Label label20Title;
     }
 }
